@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Sweetheart 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f6f1ec;
+  color: #3a2f2f;
+}
+
+section {
+  min-height: 100vh;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* FIRST PAGE */
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+/* PHOTOS */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* LETTER */
+.letter {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* BUTTON */
+button {
+  background: #e7a6b7;
+  border: none;
+  padding: 14px 28px;
+  color: white;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="hero">
+  <h1>
+    🎀💋💗  
+    HAPPY BIRTHDAY SWEETHEARTTT  
+    💗💋🎀
+  </h1>
+
+  <p>
+    OMG!!! Happieee 17 abbayii!! 😭💖  
+    I loveee youuu soo muchhh!! 💋💗
+  </p>
+
+  <br><br>
+  <button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">
+    Scroll 🫶
+  </button>
+</section>
+
+<!-- PAGE 2 -->
+<section id="memories">
+  <h2>Some of my favourite moments 🤍</h2>
+
+  <div class="gallery">
+    <img src="pic1.jpg">
+    <img src="pic2.jpg">
+    <img src="pic3.jpg">
+    <img src="pic4.jpg">
+    <img src="pic5.jpg">
+    <img src="pic6.jpg">
+  </div>
+
+  <p>Every picture has my whole heart in it 🥹💗</p>
+
+  <br>
+  <a href="https://www.youtube.com/watch?v=YOURSONGLINK" target="_blank">
+    🎵 Play our song
+  </a>
+</section>
+
+<!-- PAGE 3 -->
+<section>
+  <h2>For you, my love 💌</h2>
+
+  <div class="letter">
+    <p>
+      Write your BIG letter here 🥹💗  
+      Tell him how much he means to you,  
+      how proud you are,  
+      how special he is,  
+      and how you’ll always be there 🤍
+      <br><br>
+      You can write as much as you want here.
+    </p>
+  </div>
+</section>
+
+<!-- PAGE 4 -->
+<section>
+  <h2>A playlist just for you 🎧💗</h2>
+
+  <p>Every song reminds me of you 🤍</p>
+
+  <iframe style="border-radius:12px"
+    src="https://open.spotify.com/embed/playlist/YOURPLAYLISTID"
+    width="100%" height="380"
+    frameBorder="0"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+  </iframe>
+</section>
+
+</body>
+  </html>
